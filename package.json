@@ -28,5 +28,11 @@
     "linux": {
       "target": "AppImage"
     }
+  },
+  "allowScripts": {
+    "electron-winstaller@5.4.0": true
+  },
+  "overrides": {
+  "minimatch": "11.0.9"
   }
 }
